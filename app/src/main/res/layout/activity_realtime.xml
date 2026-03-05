@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+android:orientation="vertical"
+android:padding="16dp"
+android:layout_width="match_parent"
+android:layout_height="match_parent">
+
+<TextView
+    android:id="@+id/textRealtime"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1"
+    android:textSize="22sp"
+    android:textStyle="bold"
+    android:text="ax = 0.0\nay = 0.0\naz = 0.0\n\ngx = 0.0\ngy = 0.0\ngz = 0.0"
+    android:gravity="start"
+    android:scrollbars="vertical" />
+
+<Button
+    android:id="@+id/buttonBackRealtime"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Назад" />
+
+</LinearLayout>
